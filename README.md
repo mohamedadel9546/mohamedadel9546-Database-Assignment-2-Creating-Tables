@@ -1,2 +1,4 @@
-# mohamedadel9546-Database-Assignment-2-Creating-Tables
-Assignment repo for assignment/1-12 (Database Assignment 2 : Creating Tables)
+
+NAME: MOHAMED ADEL MOAD
+GROP:1
+ معلش ياهندسه لو سلمتو متاخر بسبب الميدتيرم والكليه بس
